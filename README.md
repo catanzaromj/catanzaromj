@@ -49,9 +49,9 @@ I help maintain several [scikit-tda](https://docs.scikit-tda.org) packages—see
 ### Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.4.3](https://github.com/scikit-tda/persim/releases/tag/v0.4.3) in [scikit-tda/persim](https://github.com/scikit-tda/persim)
-2. ℹ️ Unassigned PR [#113](https://github.com/scikit-tda/persim/pull/113) in [scikit-tda/persim](https://github.com/scikit-tda/persim)
-3. ℹ️ Assigned PR [#113](https://github.com/scikit-tda/persim/pull/113) in [scikit-tda/persim](https://github.com/scikit-tda/persim)
-4. 🗣 Commented on [#100](https://github.com/scikit-tda/ripser.py/issues/100#issuecomment-7395300508) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
-5. 🔒 Closed issue [#100](https://github.com/scikit-tda/ripser.py/issues/100) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+1. 💪 Opened PR [#244](https://github.com/scikit-tda/ripser.py/pull/244) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+2. ❗ Opened issue [#242](https://github.com/scikit-tda/ripser.py/issues/242) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+3. 💪 Opened PR [#243](https://github.com/scikit-tda/ripser.py/pull/243) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+4. ℹ️ Labeled issue [#241](https://github.com/scikit-tda/ripser.py/issues/241) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+5. ℹ️ Assigned issue [#241](https://github.com/scikit-tda/ripser.py/issues/241) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
 <!--END_SECTION:activity-->
