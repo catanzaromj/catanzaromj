@@ -49,9 +49,9 @@ I help maintain several [scikit-tda](https://docs.scikit-tda.org) packages—see
 ### Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#249](https://github.com/scikit-tda/ripser.py/pull/249) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
-2. 🎉 Merged PR [#248](https://github.com/scikit-tda/ripser.py/pull/248) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
-3. 🎉 Merged PR [#246](https://github.com/scikit-tda/ripser.py/pull/246) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
-4. 💪 Opened PR [#248](https://github.com/scikit-tda/ripser.py/pull/248) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
-5. 🔒 Closed issue [#242](https://github.com/scikit-tda/ripser.py/issues/242) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+1. 🗣 Commented on [#249](https://github.com/scikit-tda/ripser.py/pull/249#issuecomment-7461606738) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+2. 🗣 Commented on [#55](https://github.com/Ripser/ripser/issues/55#issuecomment-7459397222) in [Ripser/ripser](https://github.com/Ripser/ripser)
+3. 💪 Opened PR [#249](https://github.com/scikit-tda/ripser.py/pull/249) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+4. 🎉 Merged PR [#248](https://github.com/scikit-tda/ripser.py/pull/248) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+5. 🎉 Merged PR [#246](https://github.com/scikit-tda/ripser.py/pull/246) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
 <!--END_SECTION:activity-->
