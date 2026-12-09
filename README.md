@@ -49,9 +49,9 @@ I help maintain several [scikit-tda](https://docs.scikit-tda.org) packages—see
 ### Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#275](https://github.com/scikit-tda/kepler-mapper/pull/275) in [scikit-tda/kepler-mapper](https://github.com/scikit-tda/kepler-mapper)
-2. 🗣 Commented on [#114](https://github.com/scikit-tda/persim/pull/114#issuecomment-7524874201) in [scikit-tda/persim](https://github.com/scikit-tda/persim)
-3. 🗣 Commented on [#236](https://github.com/scikit-tda/ripser.py/pull/236#issuecomment-7524257315) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
-4. 🎉 Merged PR [#249](https://github.com/scikit-tda/ripser.py/pull/249) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
-5. 🔒 Closed issue [#245](https://github.com/scikit-tda/ripser.py/issues/245) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+1. 💪 Opened PR [#250](https://github.com/scikit-tda/ripser.py/pull/250) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+2. 🎉 Merged PR [#275](https://github.com/scikit-tda/kepler-mapper/pull/275) in [scikit-tda/kepler-mapper](https://github.com/scikit-tda/kepler-mapper)
+3. 🗣 Commented on [#114](https://github.com/scikit-tda/persim/pull/114#issuecomment-7524874201) in [scikit-tda/persim](https://github.com/scikit-tda/persim)
+4. 🗣 Commented on [#236](https://github.com/scikit-tda/ripser.py/pull/236#issuecomment-7524257315) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+5. 🎉 Merged PR [#249](https://github.com/scikit-tda/ripser.py/pull/249) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
 <!--END_SECTION:activity-->
