@@ -46,9 +46,9 @@ We help maintain several [scikit-tda](https://docs.scikit-tda.org) packages—se
 ### Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7872529085) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-2. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7868396117) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-3. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7847679547) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-4. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7847632932) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-5. 🗣 Commented on [#26](https://github.com/tdaverse/ripserr/issues/26#issuecomment-7824114970) in [tdaverse/ripserr](https://github.com/tdaverse/ripserr)
+1. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7889258184) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
+2. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7889253114) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
+3. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7872529085) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
+4. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7868396117) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
+5. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7847679547) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
 <!--END_SECTION:activity-->
