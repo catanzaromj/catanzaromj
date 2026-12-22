@@ -46,9 +46,9 @@ We help maintain several [scikit-tda](https://docs.scikit-tda.org) packages—se
 ### Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#47](https://github.com/conda-forge/ripser-feedstock/pull/47) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-2. ❌ Closed PR [#46](https://github.com/conda-forge/ripser-feedstock/pull/46) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-3. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7920554087) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-4. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7889258184) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
-5. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7889253114) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
+1. 🗣 Commented on [#236](https://github.com/scikit-tda/ripser.py/pull/236#issuecomment-7923231960) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+2. 🗣 Commented on [#133](https://github.com/scikit-tda/ripser.py/issues/133#issuecomment-7922953175) in [scikit-tda/ripser.py](https://github.com/scikit-tda/ripser.py)
+3. ❌ Closed PR [#47](https://github.com/conda-forge/ripser-feedstock/pull/47) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
+4. ❌ Closed PR [#46](https://github.com/conda-forge/ripser-feedstock/pull/46) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
+5. 🗣 Commented on [#48](https://github.com/conda-forge/ripser-feedstock/pull/48#issuecomment-7920554087) in [conda-forge/ripser-feedstock](https://github.com/conda-forge/ripser-feedstock)
 <!--END_SECTION:activity-->
